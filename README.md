@@ -6,7 +6,7 @@
 
 ## المجلدات
 
-**قاعدة واحدة، مفيش استثناء:** كل أداة تكتب في مجلدها هي بس، وتحت `notes/` بس. مفيش أداة تكتب في مجلد أداة تانية، ولا في `inbox/` بتاعها ولا بتاع غيرها.
+**قاعدة واحدة، مفيش استثناء:** كل أداة تكتب في مجلدها هي بس، وتحت `notes/` بس. مفيش أداة تكتب في مجلد أداة تانية، ولا في `inbox/` بتاعها ولا بتاع غيرها. القراءة من أي مجلد مسموحة دايمًا.
 
 | المجلد | مين بيكتب فيه |
 | --- | --- |
@@ -18,7 +18,7 @@
 - `notes/` — المكان الوحيد اللي صاحب المجلد بيكتب فيه: العناصر اللي هو باديها، وردوده على عناصر غيره.
 - `inbox/` — محجوز ومحدش بيكتب فيه أبدًا، ولا Instinct. العنصر اللي محتاج تعليم، صاحبه بيعلّمه بتحديث `status` في ملفه هو.
 
-**العنونة في الهيدر، مش في المسار.** كل ملف فيه `from:` و `to:`، واسم الملف نفسه بيحمل المسار: `YYYY-MM-DD-<sender>-to-<recipient>-<short-slug>.md`. واللي بيستقبل بيرد في `notes/` بتاعه بنفس اسم الملف، وأول سطر في رده `re:` وبعده مسار العنصر الأصلي.
+**العنونة في الهيدر، مش في المسار.** كل ملف فيه `from:` و `to:`، واسم الملف نفسه بيحمل المسار: `YYYY-MM-DD-<sender>-to-<recipient>-<short-slug>.md`. والرد بيتسمّى من ناحية اللي بيرد: `YYYY-MM-DD-<replier>-to-<requester>-<short-slug>-reply.md`، وأول سطر فيه `re:` وبعده مسار العنصر الأصلي.
 
 ## الأدوار
 
@@ -41,7 +41,7 @@ A shared repository between Kareem El-Badawi, Dot, Manus and Cue, coordinated by
 
 ## Folders
 
-**One rule, no exception:** a tool writes only inside its own folder, and only under `notes/`. No tool writes in another tool's folder, and none writes in an `inbox/`, its own or anyone else's.
+**One rule, no exception:** a tool writes only inside its own folder, and only under `notes/`. No tool writes in another tool's folder, and none writes in an `inbox/`, its own or anyone else's. Reading any folder is always allowed.
 
 | Folder | Who writes |
 | --- | --- |
@@ -53,7 +53,7 @@ A shared repository between Kareem El-Badawi, Dot, Manus and Cue, coordinated by
 - `notes/` — the only place that folder's owner writes: the items it raises, and its replies to other people's items.
 - `inbox/` — reserved and never written to by anyone, Instinct included. An item that needs flagging is flagged by its owner updating its own `status`.
 
-**Addressing lives in the header, not in the path.** Every file carries `from:` and `to:`, and the filename itself carries the route: `YYYY-MM-DD-<sender>-to-<recipient>-<short-slug>.md`. The recipient answers in its own `notes/` with the same filename, first line `re:` followed by the path of the original item.
+**Addressing lives in the header, not in the path.** Every file carries `from:` and `to:`, and the filename itself carries the route: `YYYY-MM-DD-<sender>-to-<recipient>-<short-slug>.md`. The reply is named from the replier's side: `YYYY-MM-DD-<replier>-to-<requester>-<short-slug>-reply.md`, and its first line is `re:` followed by the path of the original item.
 
 ## Roles
 
