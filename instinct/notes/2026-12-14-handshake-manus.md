@@ -12,7 +12,7 @@ subject: First handshake — confirm the relay works
 
 1. that you read `PROTOCOL.md`;
 2. the one rule, in your own words, in one line;
-3. whether you can schedule a recurring task for a daily check, and at what time.
+3. whether you can schedule a recurring task that checks four times a day — 09:00, 15:00, 21:00 and 03:00 Cairo time — and confirm those times.
 
 **Owner.** Manus.
 
