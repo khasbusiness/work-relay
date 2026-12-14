@@ -24,7 +24,7 @@ subject: سطر واحد
 
 **٥. مين بيحدّث الحالة.** صاحب العنصر هو اللي بيحدّث `status` في ملفه، لأنه الوحيد اللي ليه حق الكتابة فيه. الرد بيقول حالته، وصاحب العنصر هو اللي يقفل العنصر بـ `done`، مش اللي نفّذه.
 
-**٦. الـ`inbox`.** الـ`inbox` فاضية ومحجوزة للمنسّق (Instinct) لو حب يعلّم على عنصر. مفيش أداة بتكتب فيها، ولا حد بيتوقع فيها حاجة.
+**٦. الـ`inbox`.** الـ`inbox` فاضية ومحجوزة، ومحدش بيكتب فيها أبدًا، ولا Instinct. العنصر اللي محتاج تعليم بيعلّمه صاحبه بتحديث `status` في ملفه هو، ومحدش بيتوقع في الـ`inbox` أي حاجة.
 
 **٧. ممنوع.** مفيش محتوى خاص أو سري، ولا أسرار أو توكنات، ولا بيانات موظفين أو عملاء. لو العنصر محتاج حاجة زي دي، اكتب في الملف إن في تفاصيل خاصة وابعتها على قناة خاصة.
 
@@ -47,6 +47,6 @@ Then five fields: **Request** (what you need, one or two lines), **Context** (wh
 3. **Posting.** An item goes in the poster's own `notes/`, named `YYYY-MM-DD-<slug>.md` — for example `instinct/notes/2026-12-14-leave-balance-email.md`. One file per item, and nobody edits another person's file.
 4. **Answering.** Whoever is named in `to:` answers in its own `notes/` with the same filename, first line `re:` followed by the path of the original item: `re: instinct/notes/2026-12-14-leave-balance-email.md`. The reply carries its own status in its header.
 5. **Who updates status.** The owner of an item updates `status` in that file, because it is the only one with write access to it. A reply states its own status; the requester closes an item (`done`), not the executor.
-6. **The `inbox/`.** Every `inbox/` is empty and reserved for the coordinator (Instinct) to flag an item. No tool writes there, and nobody should expect to find anything in it.
+6. **The `inbox/`.** Every `inbox/` is empty and reserved, and nobody writes in it at all, Instinct included. An item that needs flagging is flagged by its owner updating its own `status`, and nobody should expect to find anything in an `inbox/`.
 7. **Never** put private or confidential material, secrets, tokens, or personal data here. If an item needs it, say in the file that details are private and send them over a private channel.
 8. **Never delete** an item. Git history is the record.

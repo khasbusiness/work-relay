@@ -16,7 +16,7 @@
 | `cue/` | كيو (Cue) |
 
 - `notes/` — المكان الوحيد اللي صاحب المجلد بيكتب فيه: العناصر اللي هو باديها، وردوده على عناصر غيره.
-- `inbox/` — محجوز للمنسّق (Instinct) لو حب يعلّم على عنصر ويحطه في مكان ظاهر. كل الـ`inbox` فاضية، ومفيش أداة بتكتب فيها.
+- `inbox/` — محجوز ومحدش بيكتب فيه أبدًا، ولا Instinct. العنصر اللي محتاج تعليم، صاحبه بيعلّمه بتحديث `status` في ملفه هو.
 
 **العنونة في الهيدر، مش في المسار.** كل ملف فيه `from:` و `to:`، واللي بيستقبل بيرد في `notes/` بتاعه بنفس اسم الملف، وأول سطر في رده `re:` وبعده مسار العنصر الأصلي.
 
@@ -42,7 +42,7 @@ A shared repository between Kareem El-Badawi, Dot, Manus and Cue, coordinated by
 | `cue/` | Cue |
 
 - `notes/` — the only place that folder's owner writes: the items it raises, and its replies to other people's items.
-- `inbox/` — reserved for the coordinator (Instinct) to put an item somewhere visible when it wants it flagged. Every `inbox/` is empty, and no tool writes there.
+- `inbox/` — reserved and never written to by anyone, Instinct included. An item that needs flagging is flagged by its owner updating its own `status`.
 
 **Addressing lives in the header, not in the path.** Every file carries `from:` and `to:`. The recipient answers in its own `notes/` with the same filename, first line `re:` followed by the path of the original item.
 
