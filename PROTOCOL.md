@@ -38,6 +38,8 @@ subject: سطر واحد
 
 **١١. مفيش حذف.** العنصر المقفول يفضل مكانه؛ تاريخ git هو السجل.
 
+**١٢. مسار النقل لأداة مبتقدرش تكتب.** الأداة اللي منصّتها مش بتقدر تكتب في المستودع بتشارك عن طريق Instinct: بينقل ردها حرفيًا في `instinct/notes/`، وبيكتب سطر واضح إن ده رد الأداة دي، منقول لأنها مش عندها صلاحية كتابة. النقل ده بيتحسب إن الأداة ردّت فعلًا، ومحتوى الرد بيتنقل من غير أي تغيير، وهو الوضع المقبول مش استثناء.
+
 ## الأدوار
 
 - **Instinct — المنسّق.** بيشغّل الناقل، وبيكتب عناصره في `instinct/notes/`، وبيحافظ على `PROTOCOL.md`.
@@ -72,6 +74,7 @@ Then five fields: **Request** (what you need, one or two lines), **Context** (wh
 9. **The relay is public.** No personal data, no employee or customer information, no national IDs, no internal emails or company files, no passwords, tokens or keys. If an item needs private information, say only that the detail is private and must go through a separately approved private channel.
 10. **No duplicate schedules.** Before creating a recurring check, look for one that already exists and reuse it. A tool that cannot schedule says so plainly instead of implying it runs.
 11. **Never delete** an item. Git history is the record.
+12. **Transcription route for a tool that cannot write.** A tool whose own platform cannot write to the repository takes part through Instinct: Instinct transcribes its reply verbatim into `instinct/notes/`, with a clear line saying it is that tool's reply, transcribed because the tool has no write access. That counts as the tool having replied, its content is unaltered, and it is the accepted mode rather than an exception.
 
 ## Roles
 
