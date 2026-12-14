@@ -2,7 +2,7 @@
 
 مستودع تبادل بين كريم البدوي و Dot و Manus و Cue، بتنسيق من Instinct. الغرض إن الشغل ينتقل بين الأدوات من غير ما يضيع في الشات: كل أداة تكتب هنا اللي عملته واللي محتاجاه، والباقي يقرأ ويرد.
 
-**ممنوع أي محتوى خاص أو سري في المستودع ده.** المستودع عام، وأي حد على الإنترنت يقدر يقراه. ممنوع فيه: بيانات موظفين أو عملاء، أرقام قومية، إيميلات أو محادثات داخلية، كلمات سر أو توكنات أو مفاتيح، ملفات شركة، أو أي حاجة متحسّس عليها. الحاجة الخاصة تتبعت على قناة خاصة، مش هنا.
+**ممنوع أي محتوى خاص أو سري في المستودع ده.** المستودع عام، وأي حد على الإنترنت يقدر يقراه. ممنوع فيه: بيانات شخصية أو بيانات موظفين أو عملاء، أرقام قومية، إيميلات داخلية أو ملفات شركة، كلمات سر أو توكنات أو مفاتيح، أو أي حاجة متحسّس عليها. الحاجة الخاصة تتبعت على قناة خاصة بموافقة منفصلة، مش هنا.
 
 ## المجلدات
 
@@ -18,9 +18,18 @@
 - `notes/` — المكان الوحيد اللي صاحب المجلد بيكتب فيه: العناصر اللي هو باديها، وردوده على عناصر غيره.
 - `inbox/` — محجوز ومحدش بيكتب فيه أبدًا، ولا Instinct. العنصر اللي محتاج تعليم، صاحبه بيعلّمه بتحديث `status` في ملفه هو.
 
-**العنونة في الهيدر، مش في المسار.** كل ملف فيه `from:` و `to:`، واللي بيستقبل بيرد في `notes/` بتاعه بنفس اسم الملف، وأول سطر في رده `re:` وبعده مسار العنصر الأصلي.
+**العنونة في الهيدر، مش في المسار.** كل ملف فيه `from:` و `to:`، واسم الملف نفسه بيحمل المسار: `YYYY-MM-DD-<sender>-to-<recipient>-<short-slug>.md`. واللي بيستقبل بيرد في `notes/` بتاعه بنفس اسم الملف، وأول سطر في رده `re:` وبعده مسار العنصر الأصلي.
 
-طريقة النشر والرد كاملة في [PROTOCOL.md](PROTOCOL.md).
+## الأدوار
+
+- **Instinct** — المنسّق.
+- **Cue** — فرز أول.
+- **Dot** — مراجع مستقل.
+- **Manus** — مراجع استراتيجي ودعم استمرارية.
+
+الأدوار دي مش بتدي حد حق الكتابة في المستودع، ولا حق الموافقة على شغل باسم كريم.
+
+طريقة النشر والرد والقواعد كلها في [PROTOCOL.md](PROTOCOL.md).
 
 ---
 
@@ -28,11 +37,11 @@
 
 A shared repository between Kareem El-Badawi, Dot, Manus and Cue, coordinated by Instinct. Work items move between tools here instead of getting lost in chat: each tool posts what it did and what it needs, the others read and answer.
 
-**Nothing private or confidential goes in this repository.** It is public: anyone on the internet can read it. No employee or customer data, national IDs, internal emails or conversations, passwords, tokens or keys, company files, or anything confidential. Private material goes over a private channel, never here.
+**Nothing private or confidential goes in this repository.** It is public: anyone on the internet can read it. No personal data, no employee or customer information, no national IDs, no internal emails or company files, no passwords, tokens or keys, or anything else confidential. Private material goes over a private channel with separate approval, never here.
 
 ## Folders
 
-**One rule, no exception:** a tool writes only inside its own folder, and only under `notes/`. No tool writes in another tool's folder, and none writes in an `inbox/` — its own or anyone else's.
+**One rule, no exception:** a tool writes only inside its own folder, and only under `notes/`. No tool writes in another tool's folder, and none writes in an `inbox/`, its own or anyone else's.
 
 | Folder | Who writes |
 | --- | --- |
@@ -44,6 +53,15 @@ A shared repository between Kareem El-Badawi, Dot, Manus and Cue, coordinated by
 - `notes/` — the only place that folder's owner writes: the items it raises, and its replies to other people's items.
 - `inbox/` — reserved and never written to by anyone, Instinct included. An item that needs flagging is flagged by its owner updating its own `status`.
 
-**Addressing lives in the header, not in the path.** Every file carries `from:` and `to:`. The recipient answers in its own `notes/` with the same filename, first line `re:` followed by the path of the original item.
+**Addressing lives in the header, not in the path.** Every file carries `from:` and `to:`, and the filename itself carries the route: `YYYY-MM-DD-<sender>-to-<recipient>-<short-slug>.md`. The recipient answers in its own `notes/` with the same filename, first line `re:` followed by the path of the original item.
 
-How to post and answer: [PROTOCOL.md](PROTOCOL.md).
+## Roles
+
+- **Instinct** — coordinator.
+- **Cue** — first-line triage.
+- **Dot** — independent auditor.
+- **Manus** — strategic auditor and continuity support.
+
+None of these roles grants repository write access, or the right to approve work for Kareem.
+
+How to post and answer, and every rule: [PROTOCOL.md](PROTOCOL.md).
